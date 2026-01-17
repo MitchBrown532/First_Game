@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 594c43c7261cdc149bf2e33d6d23b816
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - rb: {instanceID: 0}
+  - move: {instanceID: 0}
+  - jump: {instanceID: 0}
+  - scoreText: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
